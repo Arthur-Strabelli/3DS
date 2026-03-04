@@ -663,6 +663,48 @@ const alunos = [
         foto: "ImgsTerceirinho/YasminTerceirinhoImg.jpg"
     },
 
+        {
+        nome: "Kelvin",
+        nasc: "14/07/2008",
+        sonho: "Ser --",
+        musica:"Starman - David Bowie",
+        filme: "Sociedade dos poetas mortos",
+        insta: "@eo_kell_me",
+        foto: "ImgsTerceirinho/KellTerceirinhoImg.jpg"
+    },
+
+    {
+        nome: "Borges",
+        nasc: "08/06/2008",
+        sonho: "Ser Advogado",
+        musica:"It's called: freefall - Rainbow Kitten Suprise",
+        filme: "Your name",
+        insta: "@borgezzk",
+        foto: "ImgsTerceirinho/BorgesTerceirinhoImg.jpg"
+    },
+
+    {
+        nome: "João Mateus",
+        nasc: "24/06/2008",
+        sonho: "Ser um Jogador de futebol profissional",
+        musica:"like this - matue",
+        filme: "Homem-Aranha",
+        insta: "@jmteus_",
+        foto: "ImgsTerceirinho/JoaoMateusTerceirinhoImg.jpg"
+    },
+
+    {
+        nome: "Kauan",
+        nasc: "06/10/2008",
+        sonho: "Ser Tecnico da Informação",
+        musica:"Querido Deus - takaB",
+        filme: "Five nights at freddy's o pesadelo sem fim",
+        insta: "@kauan.drs",
+        foto: "ImgsTerceirinho/KauanTerceirinhoImg.jpg"
+    }
+
+
+
 ];
 
 function carregarAlbum() {
