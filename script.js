@@ -626,7 +626,7 @@ const alunos = [
     {
         nome: "Paola",
         nasc: "23/03/2008",
-        sonho: "Fazer Professora",
+        sonho: "Ser Professora",
         musica: "me encontra - charlie brown jr",
         filme: "supernatural",
         insta: "@___reiss0",
@@ -666,7 +666,7 @@ const alunos = [
         {
         nome: "Kelvin",
         nasc: "14/07/2008",
-        sonho: "Ser --",
+        sonho: "Ser gogoboy",
         musica:"Starman - David Bowie",
         filme: "Sociedade dos poetas mortos",
         insta: "@eo_kell_me",
