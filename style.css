@@ -944,3 +944,367 @@ h1 { text-align: center; color: #0a0a0a; text-transform: uppercase; margin-botto
         width: 450px;
     }
 }
+/* ==========================
+   Página de Sugestões
+   ========================== */
+
+.bodySugestoes {
+    background: radial-gradient(circle at 20% 20%, #112018 0%, #0E1014 60%);
+    min-height: 100vh;
+    color: white;
+}
+
+.sugestoes-main {
+    padding: 110px 40px 60px 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.sugestoes-split {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.sugestoes-form-panel,
+.sugestoes-feed-panel {
+    background: #15181f;
+    border: 1px solid #1f2630;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.08);
+}
+
+.sugestoes-form-panel {
+    border-left: 4px solid #0fce33;
+}
+
+.sugestoes-feed-panel {
+    border-right: 4px solid #0fce33;
+    max-height: 78vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.tituloSugestoes {
+    font-family: Michroma-Regular, sans-serif;
+    font-size: 34px;
+    margin: 0 0 10px 0;
+    color: white;
+    text-align: left;
+    text-shadow: none;
+    letter-spacing: 1px;
+}
+
+.tituloSugestoes span {
+    background: linear-gradient(90deg, #038e1e, #0fce33);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtituloSugestoes {
+    color: #a7b3a9;
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 18px;
+    margin: 0 0 24px 0;
+}
+
+.form-sugestao {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-sugestao .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.form-sugestao .campo-linha {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.form-sugestao label {
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 16px;
+    color: #c9d3cc;
+    letter-spacing: 0.5px;
+}
+
+.form-sugestao input[type="text"],
+.form-sugestao input[type="email"],
+.form-sugestao select,
+.form-sugestao textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #2a3340;
+    background: #0E1014;
+    color: white;
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-shadow: none;
+}
+
+.form-sugestao input:focus,
+.form-sugestao select:focus,
+.form-sugestao textarea:focus {
+    border-color: #0fce33;
+    box-shadow: 0 0 0 2px rgba(15, 206, 51, 0.25);
+}
+
+.form-sugestao textarea {
+    resize: vertical;
+    min-height: 110px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.contador-chars {
+    align-self: flex-end;
+    font-size: 12px;
+    color: #6e7b70;
+    margin-top: -2px;
+}
+
+.campo-radio {
+    border: 1px solid #2a3340;
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.campo-radio legend {
+    color: #c9d3cc;
+    font-family: Rajdhani-Bold, sans-serif;
+    padding: 0 6px;
+    font-size: 15px;
+}
+
+.campo-radio label {
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.campo-radio input[type="radio"] {
+    accent-color: #0fce33;
+}
+
+.campo-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Rajdhani-Bold, sans-serif;
+    color: #c9d3cc;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.campo-check input[type="checkbox"] {
+    accent-color: #0fce33;
+    width: 18px;
+    height: 18px;
+}
+
+.form-acoes {
+    display: flex;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.btn-enviar,
+.btn-limpar,
+.btn-mural-limpar {
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 16px;
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.btn-enviar {
+    background: linear-gradient(90deg, #038e1e, #0fce33);
+    color: white;
+    box-shadow: 0 4px 18px rgba(15, 206, 51, 0.25);
+}
+
+.btn-enviar:hover {
+    transform: translateY(-2px);
+}
+
+.btn-limpar {
+    background: transparent;
+    color: #c9d3cc;
+    border: 1px solid #2a3340;
+}
+
+.btn-limpar:hover {
+    background: #1a1f28;
+}
+
+.btn-mural-limpar {
+    background: transparent;
+    color: #ff6b6b;
+    border: 1px solid #3a2127;
+    font-size: 13px;
+    padding: 6px 12px;
+}
+
+.btn-mural-limpar:hover {
+    background: #2a1418;
+}
+
+.feedback-form {
+    margin: 0;
+    min-height: 20px;
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 15px;
+}
+
+.feedback-form.ok { color: #0fce33; }
+.feedback-form.erro { color: #ff6b6b; }
+
+/* Feed / Mural */
+
+.feed-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.feed-titulo {
+    font-family: Michroma-Regular, sans-serif;
+    font-size: 24px;
+    color: white;
+    margin: 0;
+    text-shadow: none;
+}
+
+.feed-info {
+    color: #6e7b70;
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 13px;
+    margin: 0 0 16px 0;
+}
+
+.lista-sugestoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.lista-sugestoes::-webkit-scrollbar { width: 6px; }
+.lista-sugestoes::-webkit-scrollbar-thumb {
+    background: #2a3340;
+    border-radius: 3px;
+}
+
+.sugestao-card {
+    background: #0E1014;
+    border: 1px solid #1f2630;
+    border-radius: 12px;
+    padding: 14px 16px;
+    animation: fadeIn 0.25s ease;
+}
+
+.sugestao-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+.sugestao-nome {
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 18px;
+    color: white;
+}
+
+.sugestao-tag {
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #2a3340;
+    color: white;
+}
+
+.tag-sugestão { background: linear-gradient(90deg, #038e1e, #0fce33); }
+.tag-depoimento { background: #2a4eaa; }
+.tag-elogio { background: #a3681a; }
+
+.sugestao-mensagem {
+    color: #dce4de;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 15px;
+    line-height: 1.45;
+    margin: 0 0 10px 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.sugestao-rodape {
+    display: flex;
+    justify-content: space-between;
+    color: #6e7b70;
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 13px;
+}
+
+.feed-vazio {
+    color: #6e7b70;
+    font-family: Rajdhani-Bold, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+@media (max-width: 900px) {
+    .sugestoes-main {
+        padding: 100px 16px 40px 16px;
+    }
+
+    .sugestoes-split {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .sugestoes-form-panel,
+    .sugestoes-feed-panel {
+        padding: 22px;
+    }
+
+    .sugestoes-feed-panel {
+        max-height: none;
+    }
+
+    .form-sugestao .campo-linha {
+        flex-direction: column;
+    }
+
+    .tituloSugestoes {
+        font-size: 28px;
+    }
+}
